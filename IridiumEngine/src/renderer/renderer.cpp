@@ -97,7 +97,7 @@ void Iridium::Renderer::renderer::createInstance() {
 	appInfo.apiVersion = VK_API_VERSION_1_3;
 
 	std::vector<const char*> layers;
-	layers.push_back("VK_LAYER_KHRONOS_shader_object");
+	//layers.push_back("VK_LAYER_KHRONOS_shader_object");
 	if constexpr(USE_VALIDATION_LAYERS) {
 		ENGINE_LOG_INFO("Using validation layers");
 		for(const auto layer : Iridium::Vulkan::getValidationLayers())
